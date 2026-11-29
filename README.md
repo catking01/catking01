@@ -96,40 +96,40 @@ Sunday                   14593 commits       ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    93 hrs 49 mins      █████████████████████████   100.00 % 
+Other                    86 hrs 55 mins      █████████████████████████   100.00 % 
 
 🔥 Editors: 
-Zsh Wakatime             93 hrs 48 mins      █████████████████████████   99.99 % 
+Zsh Wakatime             86 hrs 54 mins      █████████████████████████   99.99 % 
 Zsh                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Operating System: 
-Mac                      93 hrs 49 mins      █████████████████████████   100.00 % 
+Mac                      86 hrs 55 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 93 hrs 49 mins (100.0%)
+⏱ AI Coding Time: 86 hrs 55 mins (100.0%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 13,855,973,078 Input Tokens, 25,966,445 Output Tokens
+🔤 13,154,114,074 Input Tokens, 25,129,362 Output Tokens
 
-💵 $139858.05 Estimated AI Cost This Week
+💵 $132870.99 Estimated AI Cost This Week
 
-🧠 645 AI Sessions, 6974 AI Prompts
+🧠 598 AI Sessions, 6653 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📚 Verbose Prompter — average 6,975 characters per prompt
+📚 Verbose Prompter — average 6,935 characters per prompt
 🔁 Iterative Prompter — average 11 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/11/2026 06:43:39 UTC
+ Last Updated on 29/11/2026 06:01:17 UTC
 <!--END_SECTION:waka-->
 </td></tr>
 </table>
